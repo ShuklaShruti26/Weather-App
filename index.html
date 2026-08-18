@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="script.js">
+</head>
+
+<body>
+
+    <div class="weather-container">
+
+        <h1>Weather App</h1>
+
+        <p class="subtitle">
+            Check the current weather of any location
+        </p>
+
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name"
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+
+        <!-- Location Button -->
+        <button id="locationBtn">
+            📍 Use My Location
+        </button>
+
+
+        <!-- Loading -->
+        <p id="loading">Loading...</p>
+
+
+        <!-- Error -->
+        <p id="error"></p>
+
+
+        <!-- Weather Information -->
+        <div class="weather-card">
+
+            <h2 id="cityName">City</h2>
+
+            <div class="weather-icon" id="weatherIcon">
+                ☀️
+            </div>
+
+            <div class="temperature">
+                <span id="temperature">--</span>°C
+            </div>
+
+            <p id="condition">Weather Condition</p>
+
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <strong id="humidity">--%</strong>
+                </div>
+
+
+                <div class="detail">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <strong id="feelsLike">--°C</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
